@@ -3,7 +3,9 @@ Ensayo sobre dos casos de hibridación de medios desde la perspectiva de Lev Man
 
 
 **Autora:** Marina Cherta Perez
-**Asignatura:** 20.644 - Cultura Digital – Aula 1 - PEC3  
+
+**Asignatura:** 20.644 – Cultura Digital – Aula 1 – PEC3
+
 **Licencia:** [CC BY-SA 4.0](LICENSE.md)
 
 ---

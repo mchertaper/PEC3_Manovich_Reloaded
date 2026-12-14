@@ -2,8 +2,8 @@
 Ensayo sobre dos casos de hibridación de medios desde la perspectiva de Lev Manovich.
 
 
-Marina Cherta Perez
-20.644 - Cultura Digital – Aula 1 - PEC3  
+**Autora:** Marina Cherta Perez
+**Asignatura:** 20.644 - Cultura Digital – Aula 1 - PEC3  
 **Licencia:** [CC BY-SA 4.0](LICENSE.md)
 
 ---
@@ -81,7 +81,6 @@ Desde mi punto de vista, ambos ejemplos reflejan la importancia de la perspectiv
 
 - Gea Megías, M. (2022). *Herramientas y metodología crowdsourcing para la participación y creación colectiva de conocimiento abierto*. Universidad de Granada.
 - Manovich, L. (2013). *El software toma el mando*. UOC Press.
-- Adell Espinal, A. (2024). *Fundamentos y evolución de la multimedia*. Universitat Oberta de Catalunya. Recurso de aprendizaje.
 - Refik Anadol Studio (2025). *Living Architecture: Gehry*. https://refikanadol.com/works/living-architecture-ghery/
 - UN-Habitat Youth (2024). *Engaging Citizens with Minecraft: A Fun Way to Shape Our Cities!*. https://www.unhabitatyouth.org/en/engaging-citizens-with-minecraft-a-fun-way-to-shape-our-cities/
 - Minecraft (s. f.). *Block by Block*. https://www.minecraft.net/es-es/article/block-block

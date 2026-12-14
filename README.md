@@ -10,7 +10,7 @@ Ensayo sobre dos casos de hibridación de medios desde la perspectiva de Lev Man
 
 ---
 
-## Introducción: Mirar la cultura contemporánea con las gafas de Manovich
+## Introducción
 
 En *El software toma el mando* (2013), Lev Manovich plantea que la transformación digital de los medios no consiste únicamente en trasladar contenidos analógicos a formatos digitales, sino en modificar profundamente las herramientas, técnicas y procesos mediante los cuales se crean y experimentan. Esta transformación, relacionada con la incorporación del software a los distintos ámbitos de la cultura, permite que medios que anteriormente funcionaban de manera independiente puedan compartir procedimientos y combinar sus posibilidades.
 

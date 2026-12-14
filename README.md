@@ -22,6 +22,7 @@ A partir de esta perspectiva, se analizan dos proyectos contemporáneos que mues
 
 
 ![Instalación Living Architecture: Gehry](img/gehry.jpg)
+*Imagen: Vista de la instalación Living Architecture: Gehry en el Museo Guggenheim Bilbao. © Refik Anadol, Bilbao 2025. Fuente: [Refik Anadol Studio](https://refikanadol.com/works/living-architecture-ghery/).*
 
 Tradicionalmente, la arquitectura se ha representado mediante planos, fotografías, bocetos y maquetas que permiten documentar y comunicar los proyectos de construcción. Sin embargo, la incorporación del software y de la inteligencia artificial está transformando estas formas de representación, permitiendo explorar nuevas posibilidades creativas. Un ejemplo de ello es *Living Architecture: Gehry* (2025), una instalación audiovisual desarrollada por Refik Anadol Studio que reinterpreta el legado arquitectónico de Frank Gehry mediante inteligencia artificial generativa.
 
@@ -43,6 +44,7 @@ Considero que *Living Architecture: Gehry* representa un ejemplo significativo d
 
 
 ![Taller de Minecraft Block by Block](img/jatni.jpg)
+*Imagen: Participantes del proyecto Young Gamechangers en Jatni, India (2024). © UN-Habitat. Fuente: [UN-Habitat Youth](https://www.unhabitatyouth.org/en/engaging-citizens-with-minecraft-a-fun-way-to-shape-our-cities/).*
 
 Los videojuegos han evolucionado hasta convertirse en entornos digitales que permiten experimentar, construir y relacionarse con espacios tridimensionales. Aunque tradicionalmente se han asociado al entretenimiento, sus herramientas también pueden adquirir nuevas funciones cuando se aplican a otros ámbitos. Un ejemplo de esta transformación es *Block by Block*, una iniciativa impulsada por ONU-Hábitat que utiliza Minecraft como herramienta de diseño urbano participativo. En 2024, esta metodología se desarrolló en Jatni, India, mediante la participación de jóvenes de la comunidad en la propuesta de mejoras para diferentes espacios públicos.
 

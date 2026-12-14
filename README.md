@@ -20,7 +20,8 @@ A partir de esta perspectiva, se analizan dos proyectos contemporáneos que mues
 
 ## 1. Living Architecture: Gehry – Refik Anadol Studio (2025)
 
-### La arquitectura como materia generativa
+
+![Instalación Living Architecture: Gehry](img/gehry.jpg)
 
 Tradicionalmente, la arquitectura se ha representado mediante planos, fotografías, bocetos y maquetas que permiten documentar y comunicar los proyectos de construcción. Sin embargo, la incorporación del software y de la inteligencia artificial está transformando estas formas de representación, permitiendo explorar nuevas posibilidades creativas. Un ejemplo de ello es *Living Architecture: Gehry* (2025), una instalación audiovisual desarrollada por Refik Anadol Studio que reinterpreta el legado arquitectónico de Frank Gehry mediante inteligencia artificial generativa.
 
@@ -40,7 +41,8 @@ Considero que *Living Architecture: Gehry* representa un ejemplo significativo d
 
 ## 2. Minecraft: Block by Block – Jatni, India (2024)
 
-### Del videojuego al diseño urbano participativo
+
+![Taller de Minecraft Block by Block](img/jatni.jpg)
 
 Los videojuegos han evolucionado hasta convertirse en entornos digitales que permiten experimentar, construir y relacionarse con espacios tridimensionales. Aunque tradicionalmente se han asociado al entretenimiento, sus herramientas también pueden adquirir nuevas funciones cuando se aplican a otros ámbitos. Un ejemplo de esta transformación es *Block by Block*, una iniciativa impulsada por ONU-Hábitat que utiliza Minecraft como herramienta de diseño urbano participativo. En 2024, esta metodología se desarrolló en Jatni, India, mediante la participación de jóvenes de la comunidad en la propuesta de mejoras para diferentes espacios públicos.
 
@@ -61,7 +63,7 @@ Considero que *Minecraft: Block by Block* representa un ejemplo relevante de hib
 
 ---
 
-## Conclusiones: Nuevas posibilidades para los medios
+## Conclusiones
 
 Los dos proyectos analizados permiten comprender cómo la hibridación transforma las posibilidades de los medios mediante el software. Aunque parten de ámbitos diferentes, ambos muestran que las herramientas digitales pueden adquirir nuevas funciones cuando se combinan con técnicas y conocimientos procedentes de otras disciplinas.
 
